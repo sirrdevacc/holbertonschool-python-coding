@@ -2,7 +2,7 @@
 for i in range(8):
     for j in range(10):
         if j > i:
-            print(str(i)+str(j), end=", ")
+            print("{}{}".format(i, j), end=", ")
         else:
             continue
 print("89")
